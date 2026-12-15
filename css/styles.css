@@ -103,25 +103,26 @@ a {
   padding-block: 0.6rem;
 }
 
-.brand-crest {
+.brand-link {
   display: inline-flex;
   align-items: center;
-  background: var(--bg-ivory);
-  border: 1px solid rgba(214, 167, 86, 0.65);
-  border-radius: 0.75rem;
-  padding: 0.3rem 0.65rem;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  text-decoration: none;
   flex-shrink: 0;
+  transition: opacity 0.2s;
+}
+
+.brand-link:hover {
+  opacity: 0.9;
 }
 
 .brand-logo {
-  height: 2.05rem;
+  height: 2.75rem;
   width: auto;
   object-fit: contain;
 }
 
 .brand-logo-sm {
-  height: 1.85rem;
+  height: 2.55rem;
   width: auto;
   object-fit: contain;
 }
@@ -144,46 +145,6 @@ a {
   color: #171112;
   font-size: 0.7rem;
   font-weight: 700;
-}
-
-/* Filter Bar */
-.filter-strip {
-  border-top: 1px solid var(--border-subtle);
-  padding-block: 0.55rem;
-}
-
-.filter-pills {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.filter-pills::-webkit-scrollbar {
-  display: none;
-}
-
-.filter-pill {
-  flex-shrink: 0;
-  border: 0;
-  border-radius: 999px;
-  padding: 0.45rem 0.9rem;
-  font-size: 0.76rem;
-  font-weight: 600;
-  cursor: pointer;
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--text-muted);
-  transition: background-color 0.2s, color 0.2s, transform 0.15s;
-}
-
-.filter-pill:hover {
-  background: rgba(255, 255, 255, 0.15);
-}
-
-.filter-pill.is-active {
-  background: linear-gradient(135deg, #c99a49 0%, #f1d48f 48%, #b3802f 100%);
-  color: #171112;
 }
 
 /* Buttons */
@@ -460,19 +421,36 @@ a {
 }
 
 .case-pill {
-  border: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 999px;
-  padding: 0.28rem 0.65rem;
-  font-size: 0.69rem;
-  font-weight: 600;
+  padding: 0.24rem 0.62rem;
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1.25;
   cursor: pointer;
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-soft);
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.case-pill:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--text-cream);
 }
 
 .case-pill.is-active {
-  background: var(--gold);
-  color: #171112;
+  background: rgba(214, 167, 86, 0.18);
+  border-color: rgba(232, 197, 123, 0.65);
+  color: #f8e4be;
+  font-weight: 600;
+}
+
+.case-pill--subtle {
+  padding: 0.2rem 0.55rem;
+  font-size: 0.66rem;
+  border-color: rgba(255, 255, 255, 0.09);
 }
 
 .promo-title {
@@ -984,8 +962,10 @@ a {
 }
 
 .reel-video {
+  display: block;
   width: 100%;
-  max-height: 70vh;
+  max-height: 65vh;
+  margin: 0 auto;
   border-radius: 0.75rem;
 }
 
@@ -1021,11 +1001,13 @@ a {
 
 .reel-stage {
   position: relative;
-  margin-inline: 1rem;
+  width: calc(100% - 2rem);
+  max-width: calc(52vh * 0.8);
+  max-height: 52vh;
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
   border-radius: 1.1rem;
   overflow: hidden;
-  aspect-ratio: 4 / 5;
-  max-height: 50vh;
   background: #000;
   border: 1px solid var(--border-subtle);
 }
@@ -1034,6 +1016,8 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  margin: 0 auto;
 }
 
 .reel-stage-overlay {
@@ -1150,6 +1134,7 @@ a {
   max-height: 62vh;
   aspect-ratio: 4 / 5;
   object-fit: contain;
+  margin: 0 auto;
 }
 
 .lightbox-foot {
@@ -1185,8 +1170,10 @@ a {
 
 .lightbox-pills {
   display: flex;
+  align-items: center;
   gap: 0.35rem;
   overflow-x: auto;
+  padding-block: 0.1rem;
   scrollbar-width: none;
 }
 
@@ -1337,5 +1324,34 @@ a {
 
   .carousel-card {
     width: 15.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1340px;
+    padding-inline: 1.5rem;
+  }
+
+  .promotions-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: stretch;
+  }
+
+  .promo-card {
+    padding: 1rem;
+    border-radius: 1.25rem;
+  }
+
+  .promo-title {
+    font-size: 1.42rem;
+  }
+
+  .case-caption {
+    font-size: 0.71rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
