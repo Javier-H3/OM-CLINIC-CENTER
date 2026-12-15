@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>OM Clinic Center · Ofertas Navideñas</title>
+    <meta
+      name="description"
+      content="Ofertas navideñas en OM Clinic Center: 25% de descuento en Bótox, 4+4 en Quanta Chrome, Venus Legacy con regalo a elegir y Liftera 2 en 1."
+    />
+    <link rel="icon" type="image/webp" href="./public/Logo-OMCenter.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script defer src="./js/app.js"></script>
+  </head>
+  <body class="modal-open">
+    <!-- Cabecera Boutique Fija -->
+    <header class="site-header">
+      <div class="container header-bar">
+        <a href="#top" class="brand-crest" aria-label="OM Clinic Center - Inicio">
+          <img
+            src="./public/Logo-OMCenter.webp"
+            alt="OM Clinic Center"
+            class="brand-logo"
+          />
+        </a>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="open-reel-header-btn"
+            class="btn btn-outline-gold btn-sm"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none" />
+            </svg>
+            <span class="hide-xs">Ofertas navideñas</span>
+          </button>
+
+          <button
+            type="button"
+            id="open-gifts-header-btn"
+            class="btn btn-glass btn-sm"
+            aria-label="Abrir menú Mis regalos navideños"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M20 12v10H4V12" />
+              <path d="M2 7h20v5H2z" />
+              <path d="M12 22V7" />
+              <path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7Z" />
+              <path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z" />
+            </svg>
+            <span class="gifts-count-badge" id="header-gifts-count">0</span>
+          </button>
+
+          <a
+            href="https://api.whatsapp.com/send/?phone=5610347396&text=Hola%20OM%20Clinic%20Center%2C%20vengo%20desde%20la%20p%C3%A1gina%20navide%C3%B1a%20y%20quiero%20informaci%C3%B3n.&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-sm"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Pestañas de Filtro Móvil -->
+      <nav class="filter-strip" aria-label="Filtrar promociones navideñas">
+        <div class="container filter-pills" id="offer-filters">
+          <button type="button" class="filter-pill is-active" data-filter="all">
+            Todas (4)
+          </button>
+          <button type="button" class="filter-pill" data-filter="botox">
+            Bótox -25%
+          </button>
+          <button type="button" class="filter-pill" data-filter="quanta">
+            Quanta 4+4
+          </button>
+          <button type="button" class="filter-pill" data-filter="venus">
+            Venus + Regalo
+          </button>
+          <button type="button" class="filter-pill" data-filter="liftera">
+            Liftera 2 en 1
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Gala Navideño -->
+    <section id="top" class="hero-section">
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2 14.4 8.6 21 11 14.4 13.4 12 20 9.6 13.4 3 11 9.6 8.6 12 2Z" />
+          </svg>
+          <span>Especial Regalos de Navidad · OM Clinic Center</span>
+        </div>
+
+        <h1 class="hero-title">
+          Despide el año consintiéndote y comienza el
+          <span class="hero-highlight">2027 con tu mejor versión</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Descubre nuestras 4 promociones navideñas con resultados reales de antes y
+          después. Elige tus tratamientos favoritos y escríbenos directo por WhatsApp.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="https://api.whatsapp.com/send/?phone=5610347396&text=Hola%20OM%20Clinic%20Center%2C%20quiero%20aprovechar%20las%20ofertas%20navide%C3%B1as%20de%20diciembre.&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-lg"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span>Atención directa WhatsApp</span>
+          </a>
+
+          <button type="button" id="open-reel-hero-btn" class="btn btn-outline-gold btn-lg">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none" />
+            </svg>
+            <span>Ver Ofertas navideñas OM</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Principal de Ofertas -->
+    <main class="container main-content">
+      <section aria-label="Ofertas navideñas disponibles">
+        <div id="promotions-grid" class="promotions-grid"></div>
+      </section>
+
+      <!-- Galería Carrusel de Izquierda a Derecha -->
+      <section id="galeria-carrusel" class="carousel-section">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Evidencia Clínica Real</span>
+            <h2 class="section-title">Galería Antes y Después</h2>
+            <p class="section-caption">
+              Desplaza o presiona cualquier imagen para verla ampliada.
+            </p>
+          </div>
+          <div class="carousel-controls">
+            <button
+              type="button"
+              id="carousel-prev-btn"
+              class="circle-btn"
+              aria-label="Desplazar galería a la izquierda"
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              id="carousel-next-btn"
+              class="circle-btn"
+              aria-label="Desplazar galería a la derecha"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+
+        <div id="carousel-viewport" class="carousel-viewport" aria-label="Carrusel de casos Antes y Después">
+          <div id="carousel-track" class="carousel-track"></div>
+        </div>
+      </section>
+
+      <!-- Proceso en 3 Pasos -->
+      <section class="process-card" aria-label="Cómo aprovechar tu regalo navideño">
+        <div class="process-header">
+          <span class="eyebrow">Proceso Sencillo</span>
+          <h2 class="section-title">¿Cómo aprovechar tu regalo navideño?</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-num">01</span>
+            <h3>Elige tu regalo navideño</h3>
+            <p>
+              Explora las 4 ofertas de temporada y revisa los resultados reales de antes y
+              después en cada tratamiento.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">02</span>
+            <h3>Escríbenos a WhatsApp</h3>
+            <p>
+              Toca el botón de cualquier promoción o guarda tus favoritas en
+              <strong>Mis regalos navideños</strong> para enviarlas juntas.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">03</span>
+            <h3>Agenda y brilla en 2027</h3>
+            <p>
+              Recibe tu valoración médica en OM Clinic Center y asegura tu beneficio antes
+              de cerrar diciembre.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="brand-crest">
+            <img
+              src="./public/Logo-OMCenter.webp"
+              alt="OM Clinic Center"
+              class="brand-logo-sm"
+            />
+          </div>
+          <p class="footer-copy">Ofertas Navideñas · Diciembre OM Clinic Center</p>
+        </div>
+
+        <a
+          href="https://omcliniccenter.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+        >
+          <span>Conocer más en omcliniccenter.com</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Barra Fija Inferior (Concierge + Mis regalos navideños) -->
+    <div class="bottom-dock">
+      <div class="container dock-inner">
+        <button type="button" id="open-gifts-dock-btn" class="btn btn-dock-gifts">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20 12v10H4V12" />
+            <path d="M2 7h20v5H2z" />
+            <path d="M12 22V7" />
+            <path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7Z" />
+            <path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z" />
+          </svg>
+          <span>Mis regalos (<strong id="dock-gifts-count">0</strong>)</span>
+        </button>
+
+        <a
+          id="dock-whatsapp-link"
+          href="https://api.whatsapp.com/send/?phone=5610347396&text=Hola%20OM%20Clinic%20Center%2C%20quiero%20informaci%C3%B3n%20y%20disponibilidad%20sobre%20las%20ofertas%20navide%C3%B1as.&type=phone_number&app_absent=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp dock-cta"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+          </svg>
+          <span id="dock-whatsapp-label">Consultar ofertas por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Modal Inicial: Ofertas navideñas OM (abierto al cargar) -->
+    <div
+      id="story-reel-modal"
+      class="modal-backdrop is-open"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="reel-modal-title"
+    >
+      <div class="modal-card reel-card">
+        <div class="modal-head">
+          <div class="reel-head-info">
+            <span class="reel-icon-box" aria-hidden="true">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2 14.4 8.6 21 11 14.4 13.4 12 20 9.6 13.4 3 11 9.6 8.6 12 2Z" />
+              </svg>
+            </span>
+            <div>
+              <h2 id="reel-modal-title" class="reel-title">Ofertas navideñas OM</h2>
+              <p id="reel-subtitle" class="reel-subtitle">4 Promociones Especiales de Diciembre</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            id="close-reel-btn"
+            class="circle-close-btn"
+            aria-label="Cerrar Ofertas navideñas OM"
+          >
+            ✕
+          </button>
+        </div>
+
+        <!-- Video opcional video-OM si existe en public/ -->
+        <div id="reel-video-container" class="reel-video-wrap" hidden>
+          <video id="reel-video-player" controls playsinline class="reel-video">
+            <source src="./public/video-OM.mp4" type="video/mp4" />
+            <source src="./public/video-OM.webm" type="video/webm" />
+          </video>
+        </div>
+
+        <!-- Modo Story Interactivo -->
+        <div id="reel-story-container" class="reel-story-wrap">
+          <div id="reel-progress-bars" class="reel-progress-bars"></div>
+
+          <div class="reel-stage">
+            <img id="reel-stage-img" src="./public/BOTOX/BOTOX%201.jpg" alt="Ofertas navideñas OM" class="reel-stage-img" />
+            <div class="reel-stage-overlay"></div>
+
+            <div class="reel-stage-top">
+              <span id="reel-stage-badge" class="offer-badge">25% DE DESCUENTO</span>
+              <button
+                type="button"
+                id="reel-pause-btn"
+                class="circle-close-btn"
+                aria-label="Pausar presentación"
+              >
+                ❚❚
+              </button>
+            </div>
+
+            <button
+              type="button"
+              id="reel-prev-btn"
+              class="stage-nav stage-nav-left"
+              aria-label="Oferta anterior"
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              id="reel-next-btn"
+              class="stage-nav stage-nav-right"
+              aria-label="Siguiente oferta"
+            >
+              ›
+            </button>
+
+            <div class="reel-stage-bottom">
+              <span id="reel-stage-category" class="reel-stage-category"></span>
+              <h3 id="reel-stage-title" class="reel-stage-title"></h3>
+              <p id="reel-stage-desc" class="reel-stage-desc"></p>
+            </div>
+          </div>
+
+          <div class="reel-footer-actions">
+            <button type="button" id="reel-explore-btn" class="btn btn-glass btn-full">
+              Explorar ofertas en la página
+            </button>
+            <a
+              id="reel-whatsapp-btn"
+              href="https://api.whatsapp.com/send/?phone=5610347396&text=&type=phone_number&app_absent=0"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-full"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+              </svg>
+              <span id="reel-whatsapp-label">Pedir oferta por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Visor Ampliado de Imágenes (Lightbox) -->
+    <div
+      id="lightbox-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+    >
+      <div class="modal-card lightbox-card">
+        <div class="modal-head">
+          <div class="min-w-0">
+            <span id="lightbox-badge" class="lightbox-badge"></span>
+            <h2 id="lightbox-title" class="lightbox-title"></h2>
+          </div>
+          <button
+            type="button"
+            id="close-lightbox-btn"
+            class="circle-close-btn"
+            aria-label="Cerrar imagen ampliada"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="lightbox-media-box">
+          <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+          <button
+            type="button"
+            id="lightbox-prev-btn"
+            class="stage-nav stage-nav-left"
+            aria-label="Imagen anterior"
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            id="lightbox-next-btn"
+            class="stage-nav stage-nav-right"
+            aria-label="Imagen siguiente"
+          >
+            ›
+          </button>
+        </div>
+
+        <div class="lightbox-foot">
+          <div class="lightbox-meta-row">
+            <span id="lightbox-case-label" class="lightbox-case-label"></span>
+            <span id="lightbox-counter" class="lightbox-counter"></span>
+          </div>
+          <div id="lightbox-pills" class="lightbox-pills"></div>
+          <a
+            id="lightbox-whatsapp-btn"
+            href="https://api.whatsapp.com/send/?phone=5610347396&text=&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-full"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span>Consultar esta promoción por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable / Drawer: Mis regalos navideños -->
+    <div
+      id="gifts-drawer-overlay"
+      class="modal-backdrop drawer-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="gifts-drawer-title"
+    >
+      <div class="drawer-sheet">
+        <div class="drawer-head">
+          <div class="drawer-title-wrap">
+            <svg class="icon text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M20 12v10H4V12" />
+              <path d="M2 7h20v5H2z" />
+              <path d="M12 22V7" />
+              <path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7Z" />
+              <path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z" />
+            </svg>
+            <h2 id="gifts-drawer-title" class="drawer-title">Mis regalos navideños</h2>
+          </div>
+          <button
+            type="button"
+            id="close-gifts-drawer-btn"
+            class="circle-close-btn"
+            aria-label="Cerrar Mis regalos navideños"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div id="gifts-drawer-body" class="drawer-body"></div>
+
+        <div class="drawer-foot">
+          <a
+            id="drawer-whatsapp-btn"
+            href="https://api.whatsapp.com/send/?phone=5610347396&text=&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-full"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span id="drawer-whatsapp-label">Consultar por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
