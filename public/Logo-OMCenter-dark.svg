@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 152" fill="none" role="img" aria-label="OM Clinic Center">
+  <defs>
+    <linearGradient id="om-lotus-gold" x1="42" y1="8" x2="178" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A67526" />
+      <stop offset="28%" stop-color="#E5BE6B" />
+      <stop offset="52%" stop-color="#FFF0B8" />
+      <stop offset="76%" stop-color="#D4A249" />
+      <stop offset="100%" stop-color="#9A691E" />
+    </linearGradient>
+    <linearGradient id="om-rule-gold" x1="12" y1="103" x2="208" y2="103" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6A756" stop-opacity="0.08" />
+      <stop offset="22%" stop-color="#D6A756" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FFF0B8" stop-opacity="1" />
+      <stop offset="78%" stop-color="#D6A756" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#D6A756" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+  <!-- Pétalo central -->
+  <path d="M 103 79 C 78 57, 82 26, 110 7 C 138 26, 142 57, 117 79" stroke="url(#om-lotus-gold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Pétalo izquierdo -->
+  <path d="M 103 79 C 98 56, 74 44, 43 48 C 43 76, 62 89, 90 88" stroke="url(#om-lotus-gold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Pétalo derecho -->
+  <path d="M 117 79 C 122 56, 146 44, 177 48 C 177 76, 158 89, 130 88" stroke="url(#om-lotus-gold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Detalle central inferior -->
+  <path d="M 105 88 L 107.6 91.5 L 110 86.5 L 112.4 91.5 L 115 88 L 113.4 93.2 L 106.6 93.2 Z" fill="#E8C57B" fill-opacity="0.7" />
+  <!-- Línea divisoria dorada -->
+  <line x1="12" y1="103" x2="208" y2="103" stroke="url(#om-rule-gold)" stroke-width="1.6" />
+  <!-- Logotipo tipográfico claro -->
+  <text x="110" y="124" text-anchor="middle" fill="#FBF3E8" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="600" letter-spacing="2.4">OM</text>
+  <text x="110" y="143" text-anchor="middle" fill="#E6DDD2" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="500" letter-spacing="2.6">CLINIC CENTER</text>
+</svg>

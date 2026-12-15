@@ -1,2 +1,34 @@
-cambios-a-realizar
-Promotional Page om clinit center
+cambios-a-realizar.md
+Promotional Page om clinit center.md
+
+# Dependencias y compilaciones locales
+node_modules/
+dist/
+.vite/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs y variables de entorno
+*.log
+.env
+.env.*
+
+# Dependencias y compilaciones locales
+node_modules/
+dist/
+.vite/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs y variables de entorno
+*.log
+.env
+.env.*

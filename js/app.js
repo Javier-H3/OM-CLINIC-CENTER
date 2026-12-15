@@ -9,16 +9,15 @@
       orderLabel: '01',
       shortName: 'Bótox -25%',
       title: '25% de Descuento en Bótox',
-      subtitle: 'Toxina Botulínica · Expresión Natural y Descansada',
+      subtitle: 'Toxina Botulínica · Expresión fresca y natural',
       badge: '25% DE DESCUENTO',
       category: 'Rejuvenecimiento Facial',
       zones: ['Frente', 'Entrecejo', 'Patas de gallo'],
       paragraphs: [
-        'Un 25% de descuento en Bótox es uno de los regalos que tenemos para ti esta Navidad.',
-        'Porque en OM Clinic Center queremos que disfrutes de estas fiestas luciendo hermosa, aprovecha nuestras promociones navideñas para suavizar las líneas de expresión de tu frente, entrecejo y las famosas patas de gallo.'
+        'Suaviza líneas en frente, entrecejo y patas de gallo con un resultado armónico para lucir radiante en tus celebraciones.'
       ],
       closingQuote:
-        'Todo el año has invertido en muchas cosas, pero esta Navidad es momento de invertir en ti.',
+        'Todo el año has invertido en muchas cosas; esta Navidad es momento de invertir en ti.',
       images: [
         {
           id: 'botox-1',
@@ -43,16 +42,15 @@
       orderLabel: '02',
       shortName: 'Quanta 4+4',
       title: '4 + 4 en Quanta Chrome',
-      subtitle: 'Adquiere 4 sesiones y recibe +4 sesiones de regalo',
+      subtitle: 'Paga 4 sesiones láser y recibe 4 de regalo',
       badge: '4 + 4 SESIONES',
       category: 'Láser & Tono Uniforme',
       zones: ['Melasma', 'Manchas solares', 'Uniformidad del tono'],
       paragraphs: [
-        'Cuatro sesiones de Quanta Chrome más cuatro completamente de regalo es una de las mejores ofertas que tenemos para ti esta Navidad.',
-        'Porque en OM Clinic Center queremos que disfrutes de estas fiestas luciendo hermosa, aprovecha nuestras promociones navideñas para tratar el melasma, las manchas solares y mejorar la uniformidad del tono de tu piel.'
+        'Duplica tu protocolo láser para atenuar melasma y manchas solares, logrando una piel uniforme y luminosa.'
       ],
       closingQuote:
-        'Todo el año has invertido en muchas cosas, pero esta Navidad es momento de invertir en ti.',
+        'Regálale a tu rostro un tono impecable y luminoso para brillar con luz propia.',
       images: [
         {
           id: 'quanta-1',
@@ -83,30 +81,30 @@
       id: 'venus',
       orderLabel: '03',
       shortName: 'Venus + Regalo',
-      title: 'Venus Legacy + Regalo Navideño',
-      subtitle: 'Adquiere 8 sesiones corporales y elige 1 de 2 regalos exclusivos',
+      title: 'Venus Legacy + Regalo',
+      subtitle: '8 sesiones corporales + 1 regalo exclusivo',
       badge: '8 SESIONES + REGALO A ELEGIR',
       category: 'Corporal & Firmeza',
       zones: ['Abdomen', 'Piernas', 'Glúteos'],
       paragraphs: [
-        'Esta Navidad, adquiere ocho sesiones de Venus Legacy para reafirmar tu abdomen, piernas y glúteos, y elige uno de nuestros dos regalos navideños pensados para potenciar tu transformación.'
+        'Reafirma abdomen, piernas y glúteos combatiendo flacidez y celulitis, y complementa tu plan eligiendo un regalo:'
       ],
       closingQuote:
-        '¿Cuál de estos dos regalos elegirías para consentirte esta Navidad? Despide el año consintiéndote y comienza el 2027 con tu mejor versión.',
+        'Despide el año consintiéndote y comienza el 2027 con una silueta firme y renovada.',
       giftOptions: [
         {
           id: 'gift-quanta',
           shortLabel: 'Rejuvenecimiento Quanta',
-          title: 'Regalo 1: Rejuvenecimiento Fraccionado con Quanta',
+          title: 'Regalo 1: Rejuvenecimiento Quanta',
           description:
-            'Estimula el colágeno de tu rostro, mejora la textura de tu piel y suaviza las líneas de expresión.'
+            'Estimula colágeno facial, afina textura y suaviza líneas.'
         },
         {
           id: 'gift-venus-plus',
           shortLabel: '+2 Sesiones Venus Legacy',
-          title: 'Regalo 2: +2 Sesiones Adicionales de Venus Legacy',
+          title: 'Regalo 2: +2 Sesiones Venus Legacy',
           description:
-            'Combate la flacidez y mejora la apariencia de la celulitis sumando 2 sesiones extra a tu tratamiento.'
+            'Suma 10 sesiones totales para potenciar firmeza y contorno.'
         }
       ],
       images: [
@@ -133,16 +131,15 @@
       orderLabel: '04',
       shortName: 'Liftera 2 en 1',
       title: 'Dos en Uno: Liftera + Quanta',
-      subtitle: 'Adquiere Liftera facial y llévate Rejuvenecimiento Fraccionado de regalo',
+      subtitle: 'Lifting sin cirugía + Rejuvenecimiento gratis',
       badge: '2 EN 1 · REGALO INCLUIDO',
       category: 'Lifting sin Cirugía',
       zones: ['Firmeza facial', 'Contorno mandibular', 'Textura y poros'],
       paragraphs: [
-        'Esta Navidad, adquiere tu tratamiento de Liftera para reafirmar la piel de tu rostro y llévate un rejuvenecimiento fraccionado con Quanta completamente de regalo.',
-        'Con Liftera aprovechas el poder del ultrasonido focalizado para estimular tu colágeno, combatir la flacidez y recuperar la firmeza de tu piel; y con nuestro rejuvenecimiento fraccionado complementas el resultado mejorando la textura, la apariencia de los poros y las pequeñas líneas de expresión.'
+        'Tensa y redefine tu rostro con ultrasonido focalizado Liftera y recibe gratis un Rejuvenecimiento Quanta para poros y textura.'
       ],
       closingQuote:
-        'Dos tecnologías de rejuvenecimiento para consentirte esta Navidad y empezar el 2027 con un rostro firme, luminoso y renovado.',
+        'Doble tecnología antiedad para recibir el 2027 con un rostro firme y rejuvenecido.',
       images: [
         {
           id: 'liftera-2',
@@ -180,7 +177,7 @@
     selectedVenusGift: 'gift-quanta',
     selectedGifts: [],
     cardCaseIndex: { botox: 0, quanta: 0, venus: 0, liftera: 0 },
-    reelOpen: true,
+    reelOpen: false,
     reelSlide: 0,
     reelPaused: false,
     reelProgress: 0,
@@ -405,8 +402,8 @@
           promo.id +
           '">' +
           (inGifts
-            ? '✓ Agregada a Mis regalos navideños'
-            : '+ Agregar a Mis regalos navideños') +
+            ? '✓ En Mis regalos navideños'
+            : '+ Agregar a Mis regalos') +
           '</button>' +
           '</div>' +
           '</article>'
@@ -446,18 +443,20 @@
     }
   });
 
-  /* ---------------- FILTERS ---------------- */
+  /* ---------------- FILTERS (OPTIONAL) ---------------- */
   var filterStripEl = document.getElementById('offer-filters');
-  filterStripEl.addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-filter]');
-    if (!btn) return;
-    state.activeFilter = btn.getAttribute('data-filter');
-    var allBtns = filterStripEl.querySelectorAll('.filter-pill');
-    allBtns.forEach(function (b) {
-      b.classList.toggle('is-active', b === btn);
+  if (filterStripEl) {
+    filterStripEl.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-filter]');
+      if (!btn) return;
+      state.activeFilter = btn.getAttribute('data-filter');
+      var allBtns = filterStripEl.querySelectorAll('.filter-pill');
+      allBtns.forEach(function (b) {
+        b.classList.toggle('is-active', b === btn);
+      });
+      renderPromotions();
     });
-    renderPromotions();
-  });
+  }
 
   /* ---------------- MIS REGALOS NAVIDEÑOS ---------------- */
   var headerCountEl = document.getElementById('header-gifts-count');
@@ -494,7 +493,7 @@
         'Solicitar ' + count + (count === 1 ? ' regalo' : ' regalos') + ' por WhatsApp';
       drawerWhatsappLabel.textContent = 'Pedir mis regalos navideños por WhatsApp';
     } else {
-      dockWhatsappLabel.textContent = 'Consultar ofertas por WhatsApp';
+      dockWhatsappLabel.textContent = 'Consultar ofertas';
       drawerWhatsappLabel.textContent = 'Recibir asesoría por WhatsApp';
     }
 
@@ -763,7 +762,7 @@
       lightboxPills.innerHTML = items
         .map(function (it, idx) {
           return (
-            '<button type="button" class="case-pill ' +
+            '<button type="button" class="case-pill case-pill--subtle ' +
             (idx === state.lightboxIndex ? 'is-active' : '') +
             '" data-lb-idx="' +
             idx +
@@ -775,6 +774,10 @@
           );
         })
         .join('');
+      var activePill = lightboxPills.querySelector('.is-active');
+      if (activePill && activePill.scrollIntoView) {
+        activePill.scrollIntoView({ block: 'nearest', inline: 'center' });
+      }
     } else {
       lightboxPills.innerHTML = '';
     }
